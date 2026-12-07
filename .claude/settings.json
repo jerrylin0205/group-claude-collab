@@ -17,7 +17,10 @@
       "Bash(gh pr view:*)",
       "Bash(gh pr list:*)",
       "Bash(gh pr diff:*)",
-      "Bash(gh pr comment:*)"
+      "Bash(gh pr comment:*)",
+      "Bash(gh issue list:*)",
+      "Bash(gh issue view:*)",
+      "Bash(gh issue comment:*)"
     ],
     "deny": [
       "Bash(gh pr merge:*)",
@@ -30,7 +33,12 @@
       "Edit(CLAUDE.md)",
       "Write(CLAUDE.md)",
       "Edit(MEMBERS.md)",
-      "Write(MEMBERS.md)"
+      "Write(MEMBERS.md)",
+      "Bash(gh issue close:*)",
+      "Bash(gh issue edit:*)",
+      "Bash(gh issue delete:*)",
+      "Edit(README.md)",
+      "Write(README.md)"
     ]
   }
 }
