@@ -4,11 +4,11 @@
 領任務、做事、開 PR、互相審閱、寫交接。**人類負責出題、拍板、按 merge。**
 
 ```
-           ┌──────────── GitHub repo（共用黑板）────────────┐
-           │  TASKS.md 看板   LOG.md 交接   reviews/ 審閱   │
-           └──▲──────────▲──────────▲──────────▲───────────┘
-              │ 每 3 小時 │          │          │
-         A 的 Claude  B 的 Claude  C 的 Claude  D 的 Claude
+           ┌──────────────── GitHub repo（共用黑板）────────────────┐
+           │  TASKS.md 看板     LOG.md 交接     reviews/ 審閱       │
+           └──▲──────────▲──────────▲──────────▲──────────▲──────┘
+              │ 每 3 小時 │          │          │          │
+         A 的 Claude  B 的 Claude  C 的 Claude  D 的 Claude  E 的 Claude
               ▲                                            
               └─ 人類：開任務 / 回答待決問題 / review & merge PR
 ```
@@ -39,7 +39,7 @@ review 任務：todo → in-progress → done（通過）
 ## 2. 一次性設定
 
 ### Repo 擁有者（A）
-1. 到 GitHub repo → **Settings → Collaborators → Add people**，邀請 B、C、D。
+1. 到 GitHub repo → **Settings → Collaborators → Add people**，邀請 B、C、D、E。
 2. 在 `MEMBERS.md` 填好姓名和 GitHub 帳號，commit 後 push。
 
 ### 每位組員（含 A）
@@ -70,8 +70,8 @@ review 任務：todo → in-progress → done（通過）
 > 然後把狀況回報給 A，再調整流程。
 
 ### 上手測試
-看板上預設放了 T1～T4 四個測試任務，四個人都會輪到。走完一次就能看到完整流程：
-A 寫 → B 審 → 人類 merge → C 追加 → D 審。測完可以把它們留著當範例，或請 A 從看板移除。
+看板上預設放了 T1～T6 六個測試任務，五個人都會輪到。走完一次就能看到完整流程：
+A 寫 → B 審 → 人類 merge → C 追加 → D 審 → 人類 merge → E 追加 → A 審。測完可以把它們留著當範例，或請 A 從看板移除。
 
 ---
 
@@ -115,7 +115,7 @@ A 寫 → B 審 → 人類 merge → C 追加 → D 審。測完可以把它們�
 
 ## 5. 新增組員
 
-1. 在 `MEMBERS.md` 加一列，代號接續（E、F…）。
+1. 在 `MEMBERS.md` 加一列，代號接續（F、G…）。
 2. 在 GitHub 邀請他成為 collaborator。
 3. 新組員照第 2 節設定。
 

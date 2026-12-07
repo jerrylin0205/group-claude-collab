@@ -10,3 +10,5 @@
 | T2 | 【上手測試】審閱 T1 | review | B | todo | T1 | | |
 | T3 | 【上手測試】在 `sandbox/hello.md` 追加 C 的自我介紹 | work | C | todo | T1 | | |
 | T4 | 【上手測試】審閱 T3 | review | D | todo | T3 | | |
+| T5 | 【上手測試】在 `sandbox/hello.md` 追加 E 的自我介紹 | work | E | todo | T3 | | |
+| T6 | 【上手測試】審閱 T5 | review | A | todo | T5 | | |
